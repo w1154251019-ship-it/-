@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陸光協 | 個人簡介與作品檔案</title>
+    <!-- 引入支援繁體中文的優雅襯線與無襯線字體 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            /* 濃厚越南傳統美學 × 文藝復興暖色調 */
+            --bg-giay-do: #F4EFE4;        /* 越南傳統手工宣紙（Giấy Dó）米黃底色 */
+            --bg-card: #FCF9F2;           /* 絲綢暖白內頁 */
+            --do-son: #8E1B1B;            /* 越南傳統磨漆畫（Sơn Mài）硃砂紅 */
+            --vang-dong: #C89B3C;         /* 東山銅鼓（Trống Đồng）古銅金 */
+            --xanh-ngoc-bich: #2A5C55;    /* 越南翡翠玉綠 / 順化皇城琉璃綠 */
+            --xanh-men-lam: #1B4965;      /* 鉢場陶瓷（Gốm Bát Tràng）青花藍 */
+            --muc-tau: #241C18;           /* 傳統書法墨黑 */
+            --chu-phu: #5B4F45;           /* 柔和深褐字色 */
+            --vien-hoa-van: #D4BE92;      /* 淡金邊框 */
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-giay-do);
+            color: var(--muc-tau);
+            font-family: 'Noto Serif TC', serif;
+            line-height: 1.8;
+            /* 越南竹編與宣紙纖維質感背景 */
+            background-image: 
+                repeating-linear-gradient(45deg, rgba(200, 155, 60, 0.04) 0px, rgba(200, 155, 60, 0.04) 2px, transparent 2px, transparent 10px),
+                radial-gradient(rgba(142, 27, 27, 0.06) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+
+        /* 頂部固定導覽列（融入越南漆器紅與古銅金邊線） */
+        .top-bar {
+            background: linear-gradient(90deg, #2B1313 0%, #4A1818 50%, #2B1313 100%);
+            color: var(--bg-giay-do);
+            padding: 12px 28px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid var(--vang-dong);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.22);
+        }
+
+        .top-bar-brand {
+            font-size: 1.05rem;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            color: var(--vang-dong);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .guide-btn {
+            background-color: var(--vang-dong);
+            color: #241C18;
+            border: 1px solid #FFF3D6;
+            padding: 8px 18px;
+            font-family: 'Noto Sans TC', sans-serif;
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+        }
+
+        .guide-btn:hover {
+            background-color: #FFFDF9;
+            color: var(--do-son);
+            transform: translateY(-1px);
+        }
+
+        /* 主視覺履歷卡片 */
+        .container {
