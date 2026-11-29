@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>陸光協 | 個人簡介與作品檔案</title>
+<meta name="description" content="陸光協個人簡介：就讀台灣龍華科技大學，於 Makers 實習，結合越南文化與創意科技。">
+<meta property="og:title" content="陸光協 | 個人簡介與作品檔案">
+<meta property="og:description" content="陸光協個人簡介：就讀台灣龍華科技大學，於 Makers 實習，結合越南文化與創意科技。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2B1313">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%238B1E1E' stroke='%23C69C3A' stroke-width='3'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23F6E3B0' font-family='serif'%3E%E9%99%B8%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg-giay-do:#F6F1E7; --bg-card:#FCF9F2; --do-son:#8B1E1E; --vang-dong:#C69C3A;
+  --xanh-men-lam:#1E4D5C; --xanh-ngoc:#3A6B5C; --muc-tau:#261E19; --chu-phu:#5E5248; --vien-hoa-van:#D5C29B;
+  --font-body:'Noto Serif','Noto Serif TC',serif;
+  --font-head:'Cormorant Garamond','Noto Serif TC',serif;
+  --font-ui:'Be Vietnam Pro','Noto Sans TC',sans-serif;
+}
+html[lang="zh-Hant"]{
+  --font-body:'Noto Serif TC',serif; --font-head:'Noto Serif TC',serif; --font-ui:'Noto Sans TC',sans-serif;
+  --bg-giay-do:#F4EFE4; --xanh-ngoc:#2A5C55;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background-color:var(--bg-giay-do);color:var(--muc-tau);font-family:var(--font-body);line-height:1.75;
+  background-image:radial-gradient(rgba(198,156,58,.18) 1px,transparent 1px),radial-gradient(rgba(139,30,30,.08) 1px,transparent 1px);
+  background-size:28px 28px;background-position:0 0,14px 14px;
+}
+a:focus-visible,button:focus-visible{outline:3px solid var(--vang-dong);outline-offset:2px}
+
+/* Thanh trên cùng */
+.top-bar{
+  background:linear-gradient(90deg,#2B1313 0%,#3A1A16 50%,#2B1313 100%);color:var(--bg-giay-do);
+  padding:12px 28px;display:flex;justify-content:space-between;align-items:center;gap:12px;
+  border-bottom:3px solid var(--vang-dong);position:sticky;top:0;z-index:100;box-shadow:0 4px 15px rgba(0,0,0,.2);
+}
+.top-bar-brand{font-family:var(--font-head);font-size:1.05rem;font-weight:700;letter-spacing:1.5px;color:var(--vang-dong);white-space:nowrap}
+.top-actions{display:flex;align-items:center;gap:10px}
+.lang-link{
+  font-family:var(--font-ui);font-size:.82rem;font-weight:500;color:var(--bg-giay-do);text-decoration:none;
+  border:1px solid var(--vang-dong);padding:7px 12px;border-radius:4px;transition:.25s;white-space:nowrap;
+}
+.lang-link:hover{background:var(--vang-dong);color:var(--muc-tau)}
+.guide-btn{
+  background:var(--do-son);color:#FFFDF9;border:1px solid var(--vang-dong);padding:8px 18px;font-family:var(--font-ui);
+  font-size:.85rem;font-weight:500;cursor:pointer;border-radius:4px;transition:.3s;display:flex;align-items:center;gap:8px;
+  box-shadow:0 2px 8px rgba(0,0,0,.2);
+}
+.guide-btn:hover{background:var(--vang-dong);color:var(--muc-tau)}
+.guide-btn .short{display:none}
+
+.container{max-width:900px;margin:45px auto;padding:0 20px}
+.profile-card{
+  background:var(--bg-card);border:1px solid var(--vien-hoa-van);box-shadow:0 15px 40px rgba(38,30,25,.1);
+  padding:55px 50px;position:relative;
+}
+.profile-card::before{content:"";position:absolute;inset:12px;border:1.5px solid var(--vang-dong);pointer-events:none}
+.corner-ornament{position:absolute;width:24px;height:24px;border:2px solid var(--do-son);pointer-events:none}
+.top-left{top:18px;left:18px;border-right:none;border-bottom:none}
+.top-right{top:18px;right:18px;border-left:none;border-bottom:none}
+.bottom-left{bottom:18px;left:18px;border-right:none;border-top:none}
+.bottom-right{bottom:18px;right:18px;border-left:none;border-top:none}
+
+header{text-align:center;margin-bottom:40px;padding-bottom:32px;border-bottom:1px solid var(--vien-hoa-van);position:relative;z-index:2}
+.avatar-wrapper{position:relative;width:146px;height:146px;margin:0 auto 20px;display:flex;align-items:center;justify-content:center}
+.dong-son-ring{position:absolute;inset:0;border-radius:50%;border:2px dashed var(--vang-dong);animation:spinSlow 45s linear infinite}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+.avatar-frame{
+  width:130px;height:130px;border-radius:50%;border:4px solid var(--do-son);padding:3px;background:var(--bg-card);
+  overflow:hidden;z-index:2;position:relative;
+}
+.avatar-mono{
+  width:100%;height:100%;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle at 30% 25%,#A52A2A,var(--do-son) 70%);color:#F6E3B0;
+  font-family:'Noto Serif TC',serif;font-weight:700;font-size:3.4rem;line-height:1;
+}
+.avatar-frame img{position:absolute;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px);object-fit:cover;border-radius:50%}
+
+h1{font-family:'Noto Serif TC',var(--font-head);font-size:2.5rem;color:var(--do-son);letter-spacing:3px;margin-bottom:6px;line-height:1.3}
+.badge-info{
+  display:inline-block;background:var(--xanh-men-lam);color:#FFFDF9;font-family:var(--font-ui);font-size:.85rem;
+  padding:4px 16px;border-radius:20px;margin-bottom:12px;letter-spacing:.5px;line-height:1.6;
+}
+.subtitle{font-style:italic;color:var(--chu-phu);font-size:1.08rem}
+html[lang="zh-Hant"] .subtitle{font-style:normal;letter-spacing:1px}
+.lotus-divider{color:var(--vang-dong);font-size:1.3rem;margin:14px 0 0;letter-spacing:6px}
+
+section{margin-bottom:36px;position:relative;z-index:2}
+h2{
+  font-family:var(--font-head);font-size:1.5rem;font-weight:700;color:var(--do-son);border-left:4px solid var(--vang-dong);
+  padding-left:14px;margin-bottom:16px;text-transform:uppercase;letter-spacing:1px;
+}
+html[lang="zh-Hant"] h2{text-transform:none;letter-spacing:3px;font-size:1.4rem}
+.info-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;background:var(--bg-giay-do);
+  padding:20px;border:1px solid var(--vien-hoa-van);margin-top:15px;
+}
+.info-item strong{display:block;font-family:var(--font-ui);font-size:.78rem;text-transform:uppercase;color:var(--xanh-men-lam);letter-spacing:.5px}
+.info-item span{font-size:1rem;font-weight:600}
+
+.timeline-item{margin-bottom:22px;padding-left:18px;border-left:2px solid var(--vien-hoa-van);position:relative}
+.timeline-item::before{content:"❖";position:absolute;left:-8px;top:0;color:var(--do-son);background:var(--bg-card);font-size:.85rem}
+.timeline-title{font-weight:700;font-size:1.1rem}
+.timeline-org{color:var(--xanh-men-lam);font-weight:600;font-size:.95rem}
+.timeline-date{font-family:var(--font-ui);font-size:.8rem;color:var(--xanh-ngoc);font-weight:600;margin-bottom:4px}
+.timeline-item p{margin-top:5px}
+
+.skills-grid{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.skill-tag{
+  background:var(--bg-giay-do);border:1px solid var(--vang-dong);padding:6px 15px;font-family:var(--font-ui);
+  font-size:.85rem;border-radius:3px;transition:.25s;
+}
+.skill-tag:hover{background:var(--xanh-men-lam);color:#fff;border-color:var(--xanh-men-lam)}
+
+.contact{text-align:center;margin-bottom:10px}
+.contact h2{border:none;padding:0}
+.contact-links{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:18px}
+.contact-btn{
+  text-decoration:none;color:var(--do-son);border:1.5px solid var(--do-son);padding:9px 22px;font-family:var(--font-ui);
+  font-size:.88rem;font-weight:500;transition:.3s;background:transparent;
+}
+.contact-btn:hover{background:var(--do-son);color:#FFFDF9}
+footer{text-align:center;font-family:var(--font-ui);font-size:.78rem;color:var(--chu-phu);padding:0 20px 40px}
+
+/* Pop-up hướng dẫn */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(24,19,15,.85);z-index:1000;overflow-y:auto;padding:35px 15px}
+.modal-overlay.open{display:block}
+.modal-content{
+  background:var(--bg-card);max-width:850px;margin:0 auto;padding:45px 40px;border:2px solid var(--vang-dong);
+  position:relative;box-shadow:0 25px 60px rgba(0,0,0,.5);
+}
+.close-btn{position:absolute;top:14px;right:20px;background:none;border:none;font-size:2rem;color:var(--do-son);cursor:pointer;line-height:1;padding:4px 8px}
+.modal-title{font-family:'Noto Serif TC',var(--font-head);font-size:1.75rem;color:var(--do-son);text-align:center;margin-bottom:6px;letter-spacing:1px;line-height:1.35}
+.modal-sub{text-align:center;font-style:italic;color:var(--chu-phu);margin-bottom:28px}
+html[lang="zh-Hant"] .modal-sub{font-style:normal}
+.step-box{
+  background:var(--bg-giay-do);border:1px solid var(--vien-hoa-van);border-left:4px solid var(--xanh-men-lam);
+  padding:20px 24px;margin-bottom:24px;
+}
+.step-box h3{font-family:var(--font-head);color:var(--do-son);margin-bottom:10px;font-size:1.3rem;font-weight:700}
+.step-box ul,.step-box ol{margin:8px 0 0 20px}
+.step-box li{margin-bottom:8px}
+.prompt-box{
+  background:#231C18;color:#F6F1E7;padding:16px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem;
+  border-radius:4px;border-left:3px solid var(--vang-dong);margin-top:10px;white-space:pre-wrap;line-height:1.5;
+}
+code{background:rgba(198,156,58,.2);padding:2px 6px;border-radius:3px;color:var(--do-son);font-weight:600;font-size:.92em}
+
+@media (max-width:640px){
+  .profile-card{padding:38px 22px}
+  h1{font-size:2rem}
+  .modal-content{padding:36px 20px 28px}
+  .top-bar{padding:10px 14px}
+  .top-bar-brand span{display:none}
+  .guide-btn{padding:8px 12px}
+  .guide-btn .full{display:none}
+  .guide-btn .short{display:inline}
+}
+@media (prefers-reduced-motion:reduce){.dong-son-ring{animation:none}html{scroll-behavior:auto}}
+
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="top-bar-brand">❖ <span>個人簡介 • 陸光協</span></div>
+  <div class="top-actions">
+    <button class="guide-btn" type="button" id="openGuide" aria-haspopup="dialog" aria-controls="guideModal">
+      <span aria-hidden="true">📜</span> <span class="full">建立網站與 GitHub 流程手冊</span><span class="short">流程說明</span>
+    </button>
+  </div>
+</div>
+
+<main class="container">
+  <div class="profile-card">
+    <div class="corner-ornament top-left"></div><div class="corner-ornament top-right"></div>
+    <div class="corner-ornament bottom-left"></div><div class="corner-ornament bottom-right"></div>
+
+    <header>
+      <div class="avatar-wrapper">
+        <div class="dong-son-ring"></div>
+        <div class="avatar-frame">
+          <div class="avatar-mono" aria-hidden="true">陸</div>
+          <!-- Muốn dùng ảnh thật: đặt file avatar.jpg cùng thư mục với index.html. Không có ảnh thì tự hiện chữ 陸. -->
+          <img src="avatar.jpg" alt="陸光協" onerror="this.remove()">
+        </div>
+      </div>
+      <h1>陸光協</h1>
+      <div class="badge-info">23 歲 • 龍華科技大學（台灣）• Makers 實習生</div>
+      <div class="subtitle">結合越南文化底蘊與創意、現代科技思維</div>
+      <div class="lotus-divider" aria-hidden="true">❖ ❧ ❖</div>
+    </header>
+
+    <section>
+      <h2>個人簡介</h2>
+      <p>大家好！我是<strong>陸光協</strong>，今年 23 歲，目前就讀於台灣的<strong>龍華科技大學</strong>，同時在 <strong>Makers</strong> 進行校外實習。</p>
+      <p style="margin-top:10px">我樂於學習，並身處越南與台灣兩種文化的交會之中，持續精進專業知識、創意實作能力，並將數位科技應用於日常工作。</p>
+      <div class="info-grid">
+        <div class="info-item"><strong>姓名</strong><span>陸光協</span></div>
+        <div class="info-item"><strong>年齡</strong><span>23 歲</span></div>
+        <div class="info-item"><strong>就讀學校</strong><span>龍華科技大學（台灣）</span></div>
+        <div class="info-item"><strong>實習單位</strong><span>Makers</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>學習與實習</h2>
+      <div class="timeline-item">
+        <div class="timeline-date">目前</div>
+        <div class="timeline-title">實習生（Intern）</div>
+        <div class="timeline-org">Makers — 台灣</div>
+        <p>協助執行實際專案，培養團隊合作、解決問題的思維，並將數位工具運用於工作流程。</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">就學中</div>
+        <div class="timeline-title">大學生</div>
+        <div class="timeline-org">龍華科技大學 — 台灣</div>
+        <p>累積專業基礎知識，並在國際化的學習環境中精進語言能力與適應力。</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>技能與興趣領域</h2>
+      <div class="skills-grid">
+        <span class="skill-tag">創意實作（Maker）</span>
+        <span class="skill-tag">基礎網頁設計（HTML/CSS）</span>
+        <span class="skill-tag">AI 於工作上的應用</span>
+        <span class="skill-tag">越華雙語溝通</span>
+        <span class="skill-tag">團隊合作與文件管理</span>
+      </div>
+    </section>
+
+    <section class="contact">
+      <h2>與我聯繫</h2>
+      <div class="contact-links">
+        <!-- TODO: 請換成你的真實電子郵件 -->
+        <a href="mailto:emailcuaban@example.com" class="contact-btn">寄送電子郵件</a>
+        <!-- TODO: 請換成你的 GitHub 連結，例如 https://github.com/你的帳號 -->
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="contact-btn">個人 GitHub</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>© 2026 陸光協</footer>
+
+<div id="guideModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="guideTitle" aria-hidden="true">
+  <div class="modal-content">
+    <button class="close-btn" type="button" id="closeGuide" aria-label="關閉">&times;</button>
+    <h2 class="modal-title" id="guideTitle" style="border:0;padding:0;text-transform:none">個人網站建立流程手冊</h2>
+    <p class="modal-sub">從準備內容、撰寫提示詞產生 HTML，到發佈至 GitHub 的完整步驟</p>
+    <div class="step-box">
+      <h3>步驟一：蒐集並規劃網站內容</h3>
+      <p>請 AI 寫程式碼之前，先準備好四類核心資訊：</p>
+      <ul>
+        <li><strong>基本資料：</strong>姓名（陸光協）、年齡（23）、就讀學校（龍華科技大學）與實習單位（Makers）。</li>
+        <li><strong>簡短自介：</strong>2–3 句話，突顯優勢（例如：越台文化交會、重視創意實作）。</li>
+        <li><strong>照片：</strong>選一張清晰的大頭照，命名為 <code>avatar.jpg</code>，與 <code>index.html</code> 放在同一資料夾。沒有照片時，頁面會自動顯示圓框內的「陸」字。</li>
+        <li><strong>參考風格：</strong>尋找配色靈感（例如：硃砂紅、東山銅鼓金，搭配文藝復興古典畫框式版面）。</li>
+      </ul>
+    </div>
+
+    <div class="step-box">
+      <h3>步驟二：產生單一 HTML 檔的提示詞（Prompt）</h3>
+      <p>複製下方提示詞，請 AI 輸出一份完整的 <code>index.html</code>（CSS 與 JavaScript 皆內嵌，不需拆成多個檔案）：</p>
+      <div class="prompt-box">請幫我建立一個單一的 index.html（HTML、CSS、JavaScript 全部合併在同一個檔案），作為個人介紹網頁。
+- 人物資料：姓名陸光協，23 歲，就讀台灣龍華科技大學，並在 Makers 實習。
+- 設計風格：結合越南傳統文化（硃砂紅 #8B1E1E、銅鼓金 #C69C3A、青花藍 #1E4D5C）與文藝復興古典邊框（宣紙／羊皮紙底色 #F6F1E7）。
+- 額外功能：頂端固定列有一個按鈕，可開啟彈出視窗，查看建立此網頁的流程說明。
+- 技術要求：在手機與電腦上都能正常顯示。</div>
+    </div>
+
+    <div class="step-box">
+      <h3>步驟三：把網站放上 GitHub</h3>
+      <ol>
+        <li><strong>在電腦存檔：</strong>將程式碼貼到記事本或 VS Code，檔名必須是 <code>index.html</code>（類型選「所有檔案」，編碼選 <em>UTF-8</em>，才不會讓越南文與中文變亂碼）。</li>
+        <li><strong>建立新儲存庫：</strong>登入 <strong>github.com</strong> → 點右上角 <strong>+</strong> → <strong>New repository</strong>。取名（例如 <code>portfolio</code> 或 <code>luc-quang-hiep</code>），選 <strong>Public</strong> → <strong>Create repository</strong>。</li>
+        <li><strong>上傳檔案：</strong>在新儲存庫頁面點 <em>“uploading an existing file”</em>，把 <code>index.html</code>、<code>avatar.jpg</code>（若有）、<code>README.md</code>、<code>.nojekyll</code> 拖進去 → 按 <strong>Commit changes</strong>。</li>
+        <li><strong>啟用 GitHub Pages：</strong><strong>Settings</strong> → 左側 <strong>Pages</strong>。在 <em>Build and deployment</em> 的 <em>Source</em> 選 <strong>Deploy from a branch</strong>；<em>Branch</em> 選 <strong>main</strong>、資料夾選 <strong>/ (root)</strong> → <strong>Save</strong>。</li>
+        <li><strong>完成：</strong>等 1–2 分鐘後按 F5 重新整理，網址會顯示在頁面上方，格式為 <code>https://帳號.github.io/儲存庫名稱/</code>。</li>
+      </ol>
+    </div>
+
+    <div class="step-box">
+      <h3>步驟四：日後更新</h3>
+      <ul>
+        <li>在 GitHub 開啟要修改的檔案 → 點<strong>鉛筆圖示</strong> → 修改 → <strong>Commit changes</strong>，網站會在幾分鐘內自動更新。</li>
+        <li>別忘了把「與我聯繫」裡的電子郵件與 GitHub 連結換成真實資料（在檔案中搜尋 <code>TODO</code>）。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var modal = document.getElementById('guideModal');
+  var openBtn = document.getElementById('openGuide');
+  var closeBtn = document.getElementById('closeGuide');
+  function open() {
+    modal.classList.add('open'); modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden'; closeBtn.focus();
+  }
+  function close() {
+    modal.classList.remove('open'); modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = ''; openBtn.focus();
+  }
+  openBtn.addEventListener('click', open);
+  closeBtn.addEventListener('click', close);
+  modal.addEventListener('click', function (e) { if (e.target === modal) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && modal.classList.contains('open')) close(); });
+})();
+</script>
+</body>
+</html>
